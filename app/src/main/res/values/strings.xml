@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">LR6</string>
+    <string name="notes_title">Заметки</string>
+    <string name="fab_add">Добавить</string>
+    <string name="note_new_title">Новая заметка</string>
+    <string name="note_title">Заголовок</string>
+    <string name="note_description">Описание</string>
+    <string name="note_hint">Текст заметки</string>
+    <string name="note_save">Сохранить</string>
+    <string name="note_cancel">Отмена</string>
+    <string name="empty_notes">Нет заметок</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_switch_theme">Переключить тему</string>
+    <string name="action_back">Назад</string>
+    <string name="action_home">На главную</string>
+    <string name="note_no_title">Без названия</string>
+    <string name="detail_note_id">ID заметки: %1$s</string>
+    <string name="detail_note_title">Заголовок: %1$s</string>
+</resources>

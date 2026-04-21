@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LR6</string>
+    <string name="notes_title">Notes</string>
+    <string name="fab_add">Add</string>
+    <string name="note_new_title">New note</string>
+    <string name="note_title">Title</string>
+    <string name="note_description">Description</string>
+    <string name="note_hint">Note text</string>
+    <string name="note_save">Save</string>
+    <string name="note_cancel">Cancel</string>
+    <string name="empty_notes">No notes</string>
+    <string name="action_search">Search</string>
+    <string name="action_switch_theme">Switch theme</string>
+    <string name="action_back">Back</string>
+    <string name="action_home">Home</string>
+    <string name="note_no_title">Untitled</string>
+    <string name="detail_note_id">Note ID: %1$s</string>
+    <string name="detail_note_title">Title: %1$s</string>
+</resources>
